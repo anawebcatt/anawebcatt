@@ -37,17 +37,9 @@ ana@github:~$ ls tecnologias/
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rails,ruby,ts,js,postgres,git,github,docker&theme=dark&perline=8" alt="Rails, Ruby, TypeScript, JavaScript, PostgreSQL, Git, GitHub, Docker" />
-</div>
-
-<br />
-
-```bash
-ana@github:~$ linguagens --todos-os-repos
-```
-
-<div align="center">
-  <img src="./linguagens-chart.svg" width="760" alt="Linguagens que mais usei: Ruby 33,7%, JavaScript 27,6%, CSS 16,5%, HTML 14,7%, TypeScript 7,5%" />
+  <img src="https://skillicons.dev/icons?i=rails,ruby,ts,js,postgres,git,github,docker&theme=dark&perline=4" width="230" align="middle" alt="Rails, Ruby, TypeScript, JavaScript, PostgreSQL, Git, GitHub, Docker" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./linguagens-pizza.svg" width="430" align="middle" alt="Linguagens que mais usei: Ruby 33,7%, JavaScript 27,6%, CSS 16,5%, HTML 14,7%, TypeScript 7,5%" />
 </div>
 
 <br />
