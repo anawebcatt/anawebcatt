@@ -1,30 +1,55 @@
-# Oi, eu sou a Ana 👋
+<div align="center">
 
-Estudante de Engenharia de Software e estagiária em desenvolvimento full-stack.
-Trabalho em um projeto internacional com um time americano, criando ferramentas internas para revisão de dados extraídos por IA.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7E74,100:D8C7B5&height=170&section=header&text=Oi%2C%20eu%20sou%20a%20Ana&fontColor=ffffff&fontSize=42&fontAlignY=38" width="100%" alt="Oi, eu sou a Ana" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=A08F80&center=true&vCenter=true&width=560&lines=Estudante+de+Engenharia+de+Software;Estagi%C3%A1ria+full-stack+%C2%B7+Rails+%2B+TypeScript;Projeto+internacional+com+time+americano" alt="Estudante de Engenharia de Software e estagiária full-stack" />
+
+<br />
+
+<a href="https://www.linkedin.com/in/ana-lucia-weber-cattani-042973308">
+  <img src="https://img.shields.io/badge/LinkedIn-8B7E74?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/anawebcatt/ana-portfolio">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-A08F80?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio" />
+</a>
+
+</div>
+
+<br />
+
+## 👩‍💻 Sobre mim
+
+- 🎓 Estudante de Engenharia de Software
+- 💼 Estagiária em desenvolvimento full-stack
+- 🌎 Trabalho em um projeto internacional com um time americano
+- 🤖 Crio ferramentas internas para revisão de dados extraídos por IA
 
 ## 🛠️ Tecnologias
 
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat&logo=rubyonrails&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## 💼 O que eu faço
-
-- Desenvolvimento full-stack com Ruby on Rails e TypeScript
-- Telas administrativas com filtros, busca e paginação
-- Testes automatizados e revisão de código
-- Desenvolvimento assistido por IA (Claude Code)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rails,ruby,ts,js,postgres,git,github,docker&perline=8" alt="Rails, Ruby, TypeScript, JavaScript, PostgreSQL, Git, GitHub, Docker" />
+</div>
 
 ## 📚 Projetos
 
-- [web1-servico-web-rentavel](https://github.com/anawebcatt/web1-servico-web-rentavel): serviço web que roda só no navegador, sem back-end (JavaScript)
-- [conversor-moeda-interfaces](https://github.com/anawebcatt/conversor-moeda-interfaces): conversor de moedas, trabalho de arquitetura de interfaces (Ruby)
-- [ana-portfolio](https://github.com/anawebcatt/ana-portfolio): meu portfólio (HTML)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/anawebcatt/web1-servico-web-rentavel">web1-servico-web-rentavel</a></h4>
+      <p>Serviço web que roda só no navegador, sem back-end.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/anawebcatt/conversor-moeda-interfaces">conversor-moeda-interfaces</a></h4>
+      <p>Conversor de moedas, trabalho de arquitetura de interfaces.</p>
+      <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby" />
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/anawebcatt/ana-portfolio">ana-portfolio</a></h4>
+      <p>Meu portfólio pessoal.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+    </td>
+  </tr>
+</table>
 
-## 📫 Contato
-
-- LinkedIn: [ana-lucia-weber-cattani](https://www.linkedin.com/in/ana-lucia-weber-cattani-042973308)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8C7B5,100:8B7E74&height=90&section=footer" width="100%" alt="" />
