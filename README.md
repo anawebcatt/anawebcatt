@@ -29,7 +29,7 @@ ana@github:~$ cat sobre.txt
 
 - 🎓 Estudante de Engenharia de Software
 - 💼 Estagiária em desenvolvimento full-stack
-- 🌎 Trabalho em um projeto internacional com um time americano
+- 🌎 Trabalho em um projeto internacional
 - 🤖 Crio ferramentas internas para revisão de dados extraídos por IA
 
 ```bash
