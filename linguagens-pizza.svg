@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="250" viewBox="0 0 430 250" role="img" aria-label="Linguagens que mais usei">
+<style>text{font-family:"Fira Code","SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace}</style>
+<rect x="1" y="1" width="428" height="248" rx="12" fill="#15131F" stroke="#3B2A63" stroke-width="1.5"/>
+<text x="22" y="30" font-size="13" fill="#F0ABFC">$ linguagens --todos-os-repos</text>
+<path d="M125 138L125.00 50.00A88 88 0 0 1 200.28 183.58Z" fill="#7C3AED" stroke="#15131F" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M125 138L200.28 183.58A88 88 0 0 1 67.86 204.92Z" fill="#D946EF" stroke="#15131F" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M125 138L67.86 204.92A88 88 0 0 1 38.31 122.90Z" fill="#F472B6" stroke="#15131F" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M125 138L38.31 122.90A88 88 0 0 1 84.96 59.64Z" fill="#C4B5FD" stroke="#15131F" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M125 138L84.96 59.64A88 88 0 0 1 125.00 50.00Z" fill="#4F46E5" stroke="#15131F" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="246" y="67" width="13" height="13" rx="3.5" fill="#7C3AED"/>
+<text x="268" y="78" font-size="13" fill="#EDE9FE">Ruby</text>
+<text x="410" y="78" font-size="13" text-anchor="end" fill="#F0ABFC">33.7%</text>
+<rect x="246" y="98" width="13" height="13" rx="3.5" fill="#D946EF"/>
+<text x="268" y="109" font-size="13" fill="#EDE9FE">JavaScript</text>
+<text x="410" y="109" font-size="13" text-anchor="end" fill="#F0ABFC">27.6%</text>
+<rect x="246" y="129" width="13" height="13" rx="3.5" fill="#F472B6"/>
+<text x="268" y="140" font-size="13" fill="#EDE9FE">CSS</text>
+<text x="410" y="140" font-size="13" text-anchor="end" fill="#F0ABFC">16.5%</text>
+<rect x="246" y="160" width="13" height="13" rx="3.5" fill="#C4B5FD"/>
+<text x="268" y="171" font-size="13" fill="#EDE9FE">HTML</text>
+<text x="410" y="171" font-size="13" text-anchor="end" fill="#F0ABFC">14.7%</text>
+<rect x="246" y="191" width="13" height="13" rx="3.5" fill="#4F46E5"/>
+<text x="268" y="202" font-size="13" fill="#EDE9FE">TypeScript</text>
+<text x="410" y="202" font-size="13" text-anchor="end" fill="#F0ABFC">7.5%</text>
+</svg>
