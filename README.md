@@ -45,16 +45,19 @@ ana@github:~$ ls projetos/
     <td width="33%" valign="top">
       <h4><a href="https://github.com/anawebcatt/web1-servico-web-rentavel">web1-servico-web-rentavel</a></h4>
       <p>Serviço web que roda só no navegador, sem back-end.</p>
+      <p><a href="https://combinacor.pages.dev/">🔗 Ver site</a> · <a href="https://github.com/anawebcatt/web1-servico-web-rentavel">📁 Repositório</a></p>
       <img src="https://img.shields.io/badge/JavaScript-0B3D1A?style=flat-square&logo=javascript&logoColor=39FF14" alt="JavaScript" />
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/anawebcatt/conversor-moeda-interfaces">conversor-moeda-interfaces</a></h4>
       <p>Conversor de moedas, trabalho de arquitetura de interfaces.</p>
+      <p><a href="https://github.com/anawebcatt/conversor-moeda-interfaces">📁 Repositório</a></p>
       <img src="https://img.shields.io/badge/Ruby-0B3D1A?style=flat-square&logo=ruby&logoColor=39FF14" alt="Ruby" />
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://anawebcatt.github.io/ana-portfolio/02-css/">ana-portfolio</a></h4>
+      <h4><a href="https://github.com/anawebcatt/ana-portfolio">ana-portfolio</a></h4>
       <p>Meu portfólio pessoal.</p>
+      <p><a href="https://anawebcatt.github.io/ana-portfolio/02-css/">🔗 Ver site</a> · <a href="https://github.com/anawebcatt/ana-portfolio">📁 Repositório</a></p>
       <img src="https://img.shields.io/badge/HTML-0B3D1A?style=flat-square&logo=html5&logoColor=39FF14" alt="HTML" />
     </td>
   </tr>
