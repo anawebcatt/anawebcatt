@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0B3D1A,100:16A34A&height=190&section=header&text=%3E%20Oi%2C%20eu%20sou%20a%20Ana_&fontColor=39FF14&fontSize=44&fontAlignY=36&desc=ana%40github%3A~%24%20whoami&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Oi, eu sou a Ana" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:C026D3,100:F472B6&height=200&section=header&text=Oi%2C%20eu%20sou%20a%20Ana%20%E2%9C%A8&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=ana%40github%3A~%24%20whoami&descSize=16&descAlignY=57&animation=fadeIn" width="100%" alt="Oi, eu sou a Ana" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=620&lines=%24+Estudante+de+Engenharia+de+Software;%24+Estagi%C3%A1ria+full-stack+%C2%B7+Rails+%2B+TypeScript;%24+Projeto+internacional+com+time+americano" alt="Estudante de Engenharia de Software e estagiária full-stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=620&lines=%24+Estudante+de+Engenharia+de+Software;%24+Estagi%C3%A1ria+full-stack+%C2%B7+Rails+%2B+TypeScript;%24+Projeto+internacional+com+time+americano" alt="Estudante de Engenharia de Software e estagiária full-stack" />
 
 <br />
 
 <a href="https://www.linkedin.com/in/ana-lucia-weber-cattani-042973308">
-  <img src="https://img.shields.io/badge/LinkedIn-0B3D1A?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://anawebcatt.github.io/ana-portfolio/02-css/">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-0B3D1A?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="Portfólio" />
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-A21CAF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
 </a>
 <a href="https://www.instagram.com/nawebcatt/">
-  <img src="https://img.shields.io/badge/Instagram-0B3D1A?style=for-the-badge&logo=instagram&logoColor=39FF14" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="mailto:analuw.cattani@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-0B3D1A?style=for-the-badge&logo=gmail&logoColor=39FF14" alt="E-mail" />
+  <img src="https://img.shields.io/badge/E--mail-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
 
 </div>
@@ -62,19 +62,19 @@ ana@github:~$ ls projetos/
       <h4><a href="https://github.com/anawebcatt/web1-servico-web-rentavel">web1-servico-web-rentavel</a></h4>
       <p>Serviço web que roda só no navegador, sem back-end.</p>
       <p><a href="https://combinacor.pages.dev/">🔗 Ver site</a> · <a href="https://github.com/anawebcatt/web1-servico-web-rentavel">📁 Repositório</a></p>
-      <img src="https://img.shields.io/badge/JavaScript-0B3D1A?style=flat-square&logo=javascript&logoColor=39FF14" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/JavaScript-7C3AED?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/anawebcatt/conversor-moeda-interfaces">conversor-moeda-interfaces</a></h4>
       <p>Conversor de moedas, trabalho de arquitetura de interfaces.</p>
       <p><a href="https://github.com/anawebcatt/conversor-moeda-interfaces">📁 Repositório</a></p>
-      <img src="https://img.shields.io/badge/Ruby-0B3D1A?style=flat-square&logo=ruby&logoColor=39FF14" alt="Ruby" />
+      <img src="https://img.shields.io/badge/Ruby-C026D3?style=flat-square&logo=ruby&logoColor=white" alt="Ruby" />
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/anawebcatt/ana-portfolio">ana-portfolio</a></h4>
       <p>Meu portfólio pessoal.</p>
       <p><a href="https://anawebcatt.github.io/ana-portfolio/02-css/">🔗 Ver site</a> · <a href="https://github.com/anawebcatt/ana-portfolio">📁 Repositório</a></p>
-      <img src="https://img.shields.io/badge/HTML-0B3D1A?style=flat-square&logo=html5&logoColor=39FF14" alt="HTML" />
+      <img src="https://img.shields.io/badge/HTML-DB2777?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
     </td>
   </tr>
 </table>
@@ -92,4 +92,4 @@ ana@github:~$ echo "Obrigada pela visita!"
 Obrigada pela visita!
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,45:0B3D1A,100:0D1117&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:C026D3,100:7C3AED&height=110&section=footer" width="100%" alt="" />
