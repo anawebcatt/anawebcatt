@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/ana-lucia-weber-cattani-042973308">
   <img src="https://img.shields.io/badge/LinkedIn-8B7E74?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/anawebcatt/ana-portfolio">
+<a href="https://anawebcatt.github.io/ana-portfolio/02-css/">
   <img src="https://img.shields.io/badge/Portf%C3%B3lio-A08F80?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio" />
 </a>
 
@@ -45,7 +45,7 @@
       <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby" />
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/anawebcatt/ana-portfolio">ana-portfolio</a></h4>
+      <h4><a href="https://anawebcatt.github.io/ana-portfolio/02-css/">ana-portfolio</a></h4>
       <p>Meu portfólio pessoal.</p>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
     </td>
