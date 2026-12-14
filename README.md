@@ -47,7 +47,7 @@ ana@github:~$ linguagens --todos-os-repos
 ```
 
 <div align="center">
-  <img src="./linguagens.svg" width="760" alt="Linguagens que mais usei: Ruby 33,7%, JavaScript 27,6%, CSS 16,5%, HTML 14,7%, TypeScript 7,5%" />
+  <img src="./linguagens-chart.svg" width="760" alt="Linguagens que mais usei: Ruby 33,7%, JavaScript 27,6%, CSS 16,5%, HTML 14,7%, TypeScript 7,5%" />
 </div>
 
 <br />
