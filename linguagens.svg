@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312" role="img" aria-label="Linguagens que mais usei">
+<style>text{font-family:"Fira Code","SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace}</style>
+<rect x="1" y="1" width="758" height="310" rx="10" fill="#0D1117" stroke="#1F6F3A" stroke-width="1.5"/>
+<path d="M1 11a10 10 0 0 1 10-10h738a10 10 0 0 1 10 10v23H1z" fill="#0B3D1A"/>
+<circle cx="22" cy="18" r="6" fill="#FF5F56"/><circle cx="42" cy="18" r="6" fill="#FFBD2E"/><circle cx="62" cy="18" r="6" fill="#27C93F"/>
+<text x="380.0" y="23" text-anchor="middle" font-size="13" fill="#86EFAC">ana@github: ~/linguagens</text>
+<text x="24" y="60" font-size="15" fill="#39FF14">$ linguagens --todos-os-repos</text>
+<text x="24" y="100" font-size="15" fill="#D1FAE5">Ruby</text>
+<rect x="190" y="85" width="440" height="20" rx="4" fill="#12261A"/>
+<rect x="190" y="85" width="440.0" height="20" rx="4" fill="#39FF14"><animate attributeName="width" from="0" to="440.0" dur="0.9s" fill="freeze"/></rect>
+<text x="736" y="100" font-size="15" text-anchor="end" fill="#39FF14">33.7%</text>
+<text x="24" y="140" font-size="15" fill="#D1FAE5">JavaScript</text>
+<rect x="190" y="125" width="440" height="20" rx="4" fill="#12261A"/>
+<rect x="190" y="125" width="360.5" height="20" rx="4" fill="#22C55E"><animate attributeName="width" from="0" to="360.5" dur="0.9s" fill="freeze"/></rect>
+<text x="736" y="140" font-size="15" text-anchor="end" fill="#39FF14">27.6%</text>
+<text x="24" y="180" font-size="15" fill="#D1FAE5">CSS</text>
+<rect x="190" y="165" width="440" height="20" rx="4" fill="#12261A"/>
+<rect x="190" y="165" width="215.6" height="20" rx="4" fill="#16A34A"><animate attributeName="width" from="0" to="215.6" dur="0.9s" fill="freeze"/></rect>
+<text x="736" y="180" font-size="15" text-anchor="end" fill="#39FF14">16.5%</text>
+<text x="24" y="220" font-size="15" fill="#D1FAE5">HTML</text>
+<rect x="190" y="205" width="440" height="20" rx="4" fill="#12261A"/>
+<rect x="190" y="205" width="192.6" height="20" rx="4" fill="#15803D"><animate attributeName="width" from="0" to="192.6" dur="0.9s" fill="freeze"/></rect>
+<text x="736" y="220" font-size="15" text-anchor="end" fill="#39FF14">14.7%</text>
+<text x="24" y="260" font-size="15" fill="#D1FAE5">TypeScript</text>
+<rect x="190" y="245" width="440" height="20" rx="4" fill="#12261A"/>
+<rect x="190" y="245" width="98.3" height="20" rx="4" fill="#166534"><animate attributeName="width" from="0" to="98.3" dur="0.9s" fill="freeze"/></rect>
+<text x="736" y="260" font-size="15" text-anchor="end" fill="#39FF14">7.5%</text>
+<text x="24" y="298" font-size="11" fill="#4ADE80" opacity="0.75">linhas de código que escrevi · projetos pessoais + trabalho</text>
+</svg>
