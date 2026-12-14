@@ -12,6 +12,12 @@
 <a href="https://anawebcatt.github.io/ana-portfolio/02-css/">
   <img src="https://img.shields.io/badge/Portf%C3%B3lio-0B3D1A?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="Portfólio" />
 </a>
+<a href="https://www.instagram.com/nawebcatt/">
+  <img src="https://img.shields.io/badge/Instagram-0B3D1A?style=for-the-badge&logo=instagram&logoColor=39FF14" alt="Instagram" />
+</a>
+<a href="mailto:analuw.cattani@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-0B3D1A?style=for-the-badge&logo=gmail&logoColor=39FF14" alt="E-mail" />
+</a>
 
 </div>
 
@@ -32,6 +38,16 @@ ana@github:~$ ls tecnologias/
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=rails,ruby,ts,js,postgres,git,github,docker&theme=dark&perline=8" alt="Rails, Ruby, TypeScript, JavaScript, PostgreSQL, Git, GitHub, Docker" />
+</div>
+
+<br />
+
+```bash
+ana@github:~$ linguagens --todos-os-repos
+```
+
+<div align="center">
+  <img src="./linguagens.svg" width="760" alt="Linguagens que mais usei: Ruby 33,7%, JavaScript 27,6%, CSS 16,5%, HTML 14,7%, TypeScript 7,5%" />
 </div>
 
 <br />
@@ -62,6 +78,14 @@ ana@github:~$ ls projetos/
     </td>
   </tr>
 </table>
+
+```bash
+ana@github:~$ cat contato.txt
+```
+
+- 📸 Instagram: [@nawebcatt](https://www.instagram.com/nawebcatt/)
+- ✉️ E-mail: [analuw.cattani@gmail.com](mailto:analuw.cattani@gmail.com)
+- 💼 LinkedIn: [ana-lucia-weber-cattani](https://www.linkedin.com/in/ana-lucia-weber-cattani-042973308)
 
 ```bash
 ana@github:~$ echo "Obrigada pela visita!"
